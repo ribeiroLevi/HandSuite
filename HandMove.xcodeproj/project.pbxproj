@@ -21,9 +21,11 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		A8BD9EA82E422CEC0009E786 /* HandSuite.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = HandSuite.xcodeproj; sourceTree = "<group>"; };
 		A8E26FEF2E41366800B4ECA6 /* HandMove.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HandMove.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A8E26FF32E41366800B4ECA6 /* RealityKitContent */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = RealityKitContent; sourceTree = "<group>"; };
 		A8E2700E2E41366A00B4ECA6 /* HandMoveTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = HandMoveTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A8E270402E41371A00B4ECA6 /* HandSuite.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = HandSuite.xcodeproj; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -50,6 +52,11 @@
 			path = HandMoveTests;
 			sourceTree = "<group>";
 		};
+		A8E270422E41371A00B4ECA6 /* HandSuite */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = HandSuite;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -71,6 +78,13 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		A8BD9F032E422D1E0009E786 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
 		A8E26FE62E41366800B4ECA6 = {
 			isa = PBXGroup;
 			children = (
@@ -78,6 +92,7 @@
 				A8E26FF22E41366800B4ECA6 /* Packages */,
 				A8E270112E41366A00B4ECA6 /* HandMoveTests */,
 				A8E26FF02E41366800B4ECA6 /* Products */,
+				A8E270422E41371A00B4ECA6 /* HandSuite */,
 			);
 			sourceTree = "<group>";
 		};
@@ -98,6 +113,13 @@
 			path = Packages;
 			sourceTree = "<group>";
 		};
+		A8E270432E41371A00B4ECA6 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -115,6 +137,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				A8E26FF12E41366800B4ECA6 /* HandMove */,
+				A8E270422E41371A00B4ECA6 /* HandSuite */,
 			);
 			name = HandMove;
 			packageProductDependencies = (
@@ -178,6 +201,16 @@
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A8E26FF02E41366800B4ECA6 /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = A8E270432E41371A00B4ECA6 /* Products */;
+					ProjectRef = A8E270402E41371A00B4ECA6 /* HandSuite.xcodeproj */;
+				},
+				{
+					ProductGroup = A8BD9F032E422D1E0009E786 /* Products */;
+					ProjectRef = A8BD9EA82E422CEC0009E786 /* HandSuite.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				A8E26FEE2E41366800B4ECA6 /* HandMove */,
